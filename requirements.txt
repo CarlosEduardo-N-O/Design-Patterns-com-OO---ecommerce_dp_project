@@ -1,0 +1,2 @@
+pytest==9.0.1
+dataclasses; python_version<'3.7'
